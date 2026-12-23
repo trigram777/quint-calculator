@@ -1,0 +1,9 @@
+The quint, short for quintessence card, is the Major Arcana card derived from all the cards of a Tarot spread. Added up and reduced the usual way, some cards come up far too often and others can't come up at all: in a spread of three Major Arcana, neither the Magician nor the Popess can ever be the quint.
+
+This calculator gives every numbered Major, I to XXI, exactly the same chance, 1 in 21, for any spread of three to twenty cards, drawn from the 22 Majors or from all 78. Tap your cards in the order you drew them: each card counts its place among the cards still in the deck when it was drawn, which is why the order matters, and why the quint is not the one you would add up by hand. Following Alejandro Jodorowsky, the Fool has no number: it counts in the spread but is never the quint.
+
+How the math works, proved, for specialists: hepteract.com/quint/proof/
+
+It is a calculator, and it gives no meanings or prognostications. Offline: no internet access, no accounts, no analytics, no ads.
+
+The card images are the CBD Tarot de Marseille by Dr. Yoav Ben-Dov, www.cbdtarot.com, licensed CC BY-NC-SA 3.0, upscaled and shared under the same license. The code is GPL-3.0-or-later.

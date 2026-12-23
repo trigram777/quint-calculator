@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Written by art/icon.py: the cross of five, the quint filled in the middle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="1.4" android:pathData="M38.350,46.950H45.450A0.5,0.5 0 0 1 45.950,47.450V60.550A0.5,0.5 0 0 1 45.450,61.050H38.350A0.5,0.5 0 0 1 37.850,60.550V47.450A0.5,0.5 0 0 1 38.350,46.950ZM62.550,46.950H69.650A0.5,0.5 0 0 1 70.150,47.450V60.550A0.5,0.5 0 0 1 69.650,61.050H62.550A0.5,0.5 0 0 1 62.050,60.550V47.450A0.5,0.5 0 0 1 62.550,46.950ZM50.450,28.850H57.550A0.5,0.5 0 0 1 58.050,29.350V42.450A0.5,0.5 0 0 1 57.550,42.950H50.450A0.5,0.5 0 0 1 49.950,42.450V29.350A0.5,0.5 0 0 1 50.450,28.850ZM50.450,65.050H57.550A0.5,0.5 0 0 1 58.050,65.550V78.650A0.5,0.5 0 0 1 57.550,79.150H50.450A0.5,0.5 0 0 1 49.950,78.650V65.550A0.5,0.5 0 0 1 50.450,65.050Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M50.450,46.250H57.550A1.2,1.2 0 0 1 58.750,47.450V60.550A1.2,1.2 0 0 1 57.550,61.750H50.450A1.2,1.2 0 0 1 49.250,60.550V47.450A1.2,1.2 0 0 1 50.450,46.250Z" />
+</vector>

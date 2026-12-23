@@ -1,0 +1,904 @@
+[
+ {
+  "id": "major:0",
+  "label": "LE·MAT",
+  "canonical_id": 0,
+  "values": {
+   "majors/mat0": 0,
+   "majors/mat22": 22,
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 22,
+   "full/courts11-14/mat0": 0,
+   "full/courts11-14/mat22": 22
+  }
+ },
+ {
+  "id": "major:1",
+  "label": "I LE·BATELEUR",
+  "canonical_id": 1,
+  "values": {
+   "majors/mat0": 1,
+   "majors/mat22": 1,
+   "full/courts0/mat0": 1,
+   "full/courts0/mat22": 1,
+   "full/courts11-14/mat0": 1,
+   "full/courts11-14/mat22": 1
+  }
+ },
+ {
+  "id": "major:2",
+  "label": "II LA·PAPESSE",
+  "canonical_id": 2,
+  "values": {
+   "majors/mat0": 2,
+   "majors/mat22": 2,
+   "full/courts0/mat0": 2,
+   "full/courts0/mat22": 2,
+   "full/courts11-14/mat0": 2,
+   "full/courts11-14/mat22": 2
+  }
+ },
+ {
+  "id": "major:3",
+  "label": "III L’IMPERATRICE",
+  "canonical_id": 3,
+  "values": {
+   "majors/mat0": 3,
+   "majors/mat22": 3,
+   "full/courts0/mat0": 3,
+   "full/courts0/mat22": 3,
+   "full/courts11-14/mat0": 3,
+   "full/courts11-14/mat22": 3
+  }
+ },
+ {
+  "id": "major:4",
+  "label": "IIII L’EMPEREUR",
+  "canonical_id": 4,
+  "values": {
+   "majors/mat0": 4,
+   "majors/mat22": 4,
+   "full/courts0/mat0": 4,
+   "full/courts0/mat22": 4,
+   "full/courts11-14/mat0": 4,
+   "full/courts11-14/mat22": 4
+  }
+ },
+ {
+  "id": "major:5",
+  "label": "V LE·PAPE",
+  "canonical_id": 5,
+  "values": {
+   "majors/mat0": 5,
+   "majors/mat22": 5,
+   "full/courts0/mat0": 5,
+   "full/courts0/mat22": 5,
+   "full/courts11-14/mat0": 5,
+   "full/courts11-14/mat22": 5
+  }
+ },
+ {
+  "id": "major:6",
+  "label": "VI LAMOVREVX",
+  "canonical_id": 6,
+  "values": {
+   "majors/mat0": 6,
+   "majors/mat22": 6,
+   "full/courts0/mat0": 6,
+   "full/courts0/mat22": 6,
+   "full/courts11-14/mat0": 6,
+   "full/courts11-14/mat22": 6
+  }
+ },
+ {
+  "id": "major:7",
+  "label": "VII LE CHARIOT",
+  "canonical_id": 7,
+  "values": {
+   "majors/mat0": 7,
+   "majors/mat22": 7,
+   "full/courts0/mat0": 7,
+   "full/courts0/mat22": 7,
+   "full/courts11-14/mat0": 7,
+   "full/courts11-14/mat22": 7
+  }
+ },
+ {
+  "id": "major:8",
+  "label": "VIII LA JUSTICE",
+  "canonical_id": 8,
+  "values": {
+   "majors/mat0": 8,
+   "majors/mat22": 8,
+   "full/courts0/mat0": 8,
+   "full/courts0/mat22": 8,
+   "full/courts11-14/mat0": 8,
+   "full/courts11-14/mat22": 8
+  }
+ },
+ {
+  "id": "major:9",
+  "label": "VIIII L’HERMITE",
+  "canonical_id": 9,
+  "values": {
+   "majors/mat0": 9,
+   "majors/mat22": 9,
+   "full/courts0/mat0": 9,
+   "full/courts0/mat22": 9,
+   "full/courts11-14/mat0": 9,
+   "full/courts11-14/mat22": 9
+  }
+ },
+ {
+  "id": "major:10",
+  "label": "X L’A·ROVE·DE·FORTVNE",
+  "canonical_id": 10,
+  "values": {
+   "majors/mat0": 10,
+   "majors/mat22": 10,
+   "full/courts0/mat0": 10,
+   "full/courts0/mat22": 10,
+   "full/courts11-14/mat0": 10,
+   "full/courts11-14/mat22": 10
+  }
+ },
+ {
+  "id": "major:11",
+  "label": "XI LA·FORCE",
+  "canonical_id": 11,
+  "values": {
+   "majors/mat0": 11,
+   "majors/mat22": 11,
+   "full/courts0/mat0": 11,
+   "full/courts0/mat22": 11,
+   "full/courts11-14/mat0": 11,
+   "full/courts11-14/mat22": 11
+  }
+ },
+ {
+  "id": "major:12",
+  "label": "XII LE·PENDU",
+  "canonical_id": 12,
+  "values": {
+   "majors/mat0": 12,
+   "majors/mat22": 12,
+   "full/courts0/mat0": 12,
+   "full/courts0/mat22": 12,
+   "full/courts11-14/mat0": 12,
+   "full/courts11-14/mat22": 12
+  }
+ },
+ {
+  "id": "major:13",
+  "label": "XIII",
+  "canonical_id": 13,
+  "values": {
+   "majors/mat0": 13,
+   "majors/mat22": 13,
+   "full/courts0/mat0": 13,
+   "full/courts0/mat22": 13,
+   "full/courts11-14/mat0": 13,
+   "full/courts11-14/mat22": 13
+  }
+ },
+ {
+  "id": "major:14",
+  "label": "XIIII TEMPERANCE",
+  "canonical_id": 14,
+  "values": {
+   "majors/mat0": 14,
+   "majors/mat22": 14,
+   "full/courts0/mat0": 14,
+   "full/courts0/mat22": 14,
+   "full/courts11-14/mat0": 14,
+   "full/courts11-14/mat22": 14
+  }
+ },
+ {
+  "id": "major:15",
+  "label": "XV LE·DIABLE",
+  "canonical_id": 15,
+  "values": {
+   "majors/mat0": 15,
+   "majors/mat22": 15,
+   "full/courts0/mat0": 15,
+   "full/courts0/mat22": 15,
+   "full/courts11-14/mat0": 15,
+   "full/courts11-14/mat22": 15
+  }
+ },
+ {
+  "id": "major:16",
+  "label": "XVI LA·MAISON·DIEV",
+  "canonical_id": 16,
+  "values": {
+   "majors/mat0": 16,
+   "majors/mat22": 16,
+   "full/courts0/mat0": 16,
+   "full/courts0/mat22": 16,
+   "full/courts11-14/mat0": 16,
+   "full/courts11-14/mat22": 16
+  }
+ },
+ {
+  "id": "major:17",
+  "label": "XVII LE TOILLE",
+  "canonical_id": 17,
+  "values": {
+   "majors/mat0": 17,
+   "majors/mat22": 17,
+   "full/courts0/mat0": 17,
+   "full/courts0/mat22": 17,
+   "full/courts11-14/mat0": 17,
+   "full/courts11-14/mat22": 17
+  }
+ },
+ {
+  "id": "major:18",
+  "label": "XVIII LA·LUNE",
+  "canonical_id": 18,
+  "values": {
+   "majors/mat0": 18,
+   "majors/mat22": 18,
+   "full/courts0/mat0": 18,
+   "full/courts0/mat22": 18,
+   "full/courts11-14/mat0": 18,
+   "full/courts11-14/mat22": 18
+  }
+ },
+ {
+  "id": "major:19",
+  "label": "XVIIII LE·SOLEIL",
+  "canonical_id": 19,
+  "values": {
+   "majors/mat0": 19,
+   "majors/mat22": 19,
+   "full/courts0/mat0": 19,
+   "full/courts0/mat22": 19,
+   "full/courts11-14/mat0": 19,
+   "full/courts11-14/mat22": 19
+  }
+ },
+ {
+  "id": "major:20",
+  "label": "XX LE·JUGEMENT",
+  "canonical_id": 20,
+  "values": {
+   "majors/mat0": 20,
+   "majors/mat22": 20,
+   "full/courts0/mat0": 20,
+   "full/courts0/mat22": 20,
+   "full/courts11-14/mat0": 20,
+   "full/courts11-14/mat22": 20
+  }
+ },
+ {
+  "id": "major:21",
+  "label": "XXI LE·MONDE",
+  "canonical_id": 21,
+  "values": {
+   "majors/mat0": 21,
+   "majors/mat22": 21,
+   "full/courts0/mat0": 21,
+   "full/courts0/mat22": 21,
+   "full/courts11-14/mat0": 21,
+   "full/courts11-14/mat22": 21
+  }
+ },
+ {
+  "id": "minor:0",
+  "label": "AS DE BATON",
+  "canonical_id": 22,
+  "values": {
+   "full/courts0/mat0": 1,
+   "full/courts0/mat22": 1,
+   "full/courts11-14/mat0": 1,
+   "full/courts11-14/mat22": 1
+  }
+ },
+ {
+  "id": "minor:1",
+  "label": "DEUX DE BATON",
+  "canonical_id": 23,
+  "values": {
+   "full/courts0/mat0": 2,
+   "full/courts0/mat22": 2,
+   "full/courts11-14/mat0": 2,
+   "full/courts11-14/mat22": 2
+  }
+ },
+ {
+  "id": "minor:2",
+  "label": "TROIS DE BATON",
+  "canonical_id": 24,
+  "values": {
+   "full/courts0/mat0": 3,
+   "full/courts0/mat22": 3,
+   "full/courts11-14/mat0": 3,
+   "full/courts11-14/mat22": 3
+  }
+ },
+ {
+  "id": "minor:3",
+  "label": "QUATRE DE BATON",
+  "canonical_id": 25,
+  "values": {
+   "full/courts0/mat0": 4,
+   "full/courts0/mat22": 4,
+   "full/courts11-14/mat0": 4,
+   "full/courts11-14/mat22": 4
+  }
+ },
+ {
+  "id": "minor:4",
+  "label": "CINQ DE BATON",
+  "canonical_id": 26,
+  "values": {
+   "full/courts0/mat0": 5,
+   "full/courts0/mat22": 5,
+   "full/courts11-14/mat0": 5,
+   "full/courts11-14/mat22": 5
+  }
+ },
+ {
+  "id": "minor:5",
+  "label": "SIX DE BATON",
+  "canonical_id": 27,
+  "values": {
+   "full/courts0/mat0": 6,
+   "full/courts0/mat22": 6,
+   "full/courts11-14/mat0": 6,
+   "full/courts11-14/mat22": 6
+  }
+ },
+ {
+  "id": "minor:6",
+  "label": "SEPT DE BATON",
+  "canonical_id": 28,
+  "values": {
+   "full/courts0/mat0": 7,
+   "full/courts0/mat22": 7,
+   "full/courts11-14/mat0": 7,
+   "full/courts11-14/mat22": 7
+  }
+ },
+ {
+  "id": "minor:7",
+  "label": "HUIT DE BATON",
+  "canonical_id": 29,
+  "values": {
+   "full/courts0/mat0": 8,
+   "full/courts0/mat22": 8,
+   "full/courts11-14/mat0": 8,
+   "full/courts11-14/mat22": 8
+  }
+ },
+ {
+  "id": "minor:8",
+  "label": "NEUF DE BATON",
+  "canonical_id": 30,
+  "values": {
+   "full/courts0/mat0": 9,
+   "full/courts0/mat22": 9,
+   "full/courts11-14/mat0": 9,
+   "full/courts11-14/mat22": 9
+  }
+ },
+ {
+  "id": "minor:9",
+  "label": "DIX DE BATON",
+  "canonical_id": 31,
+  "values": {
+   "full/courts0/mat0": 10,
+   "full/courts0/mat22": 10,
+   "full/courts11-14/mat0": 10,
+   "full/courts11-14/mat22": 10
+  }
+ },
+ {
+  "id": "minor:10",
+  "label": "VALET DEBATON·",
+  "canonical_id": 32,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 11,
+   "full/courts11-14/mat22": 11
+  }
+ },
+ {
+  "id": "minor:11",
+  "label": "CAVALIER·DEBATON·",
+  "canonical_id": 33,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 12,
+   "full/courts11-14/mat22": 12
+  }
+ },
+ {
+  "id": "minor:12",
+  "label": "REYNE DE BASTON·",
+  "canonical_id": 34,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 13,
+   "full/courts11-14/mat22": 13
+  }
+ },
+ {
+  "id": "minor:13",
+  "label": "ROY·DE·BATON",
+  "canonical_id": 35,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 14,
+   "full/courts11-14/mat22": 14
+  }
+ },
+ {
+  "id": "minor:14",
+  "label": "AS DE COUPE",
+  "canonical_id": 36,
+  "values": {
+   "full/courts0/mat0": 1,
+   "full/courts0/mat22": 1,
+   "full/courts11-14/mat0": 1,
+   "full/courts11-14/mat22": 1
+  }
+ },
+ {
+  "id": "minor:15",
+  "label": "DEUX DE COUPE",
+  "canonical_id": 37,
+  "values": {
+   "full/courts0/mat0": 2,
+   "full/courts0/mat22": 2,
+   "full/courts11-14/mat0": 2,
+   "full/courts11-14/mat22": 2
+  }
+ },
+ {
+  "id": "minor:16",
+  "label": "TROIS DE COUPE",
+  "canonical_id": 38,
+  "values": {
+   "full/courts0/mat0": 3,
+   "full/courts0/mat22": 3,
+   "full/courts11-14/mat0": 3,
+   "full/courts11-14/mat22": 3
+  }
+ },
+ {
+  "id": "minor:17",
+  "label": "QUATRE DE COUPE",
+  "canonical_id": 39,
+  "values": {
+   "full/courts0/mat0": 4,
+   "full/courts0/mat22": 4,
+   "full/courts11-14/mat0": 4,
+   "full/courts11-14/mat22": 4
+  }
+ },
+ {
+  "id": "minor:18",
+  "label": "CINQ DE COUPE",
+  "canonical_id": 40,
+  "values": {
+   "full/courts0/mat0": 5,
+   "full/courts0/mat22": 5,
+   "full/courts11-14/mat0": 5,
+   "full/courts11-14/mat22": 5
+  }
+ },
+ {
+  "id": "minor:19",
+  "label": "SIX DE COUPE",
+  "canonical_id": 41,
+  "values": {
+   "full/courts0/mat0": 6,
+   "full/courts0/mat22": 6,
+   "full/courts11-14/mat0": 6,
+   "full/courts11-14/mat22": 6
+  }
+ },
+ {
+  "id": "minor:20",
+  "label": "SEPT DE COUPE",
+  "canonical_id": 42,
+  "values": {
+   "full/courts0/mat0": 7,
+   "full/courts0/mat22": 7,
+   "full/courts11-14/mat0": 7,
+   "full/courts11-14/mat22": 7
+  }
+ },
+ {
+  "id": "minor:21",
+  "label": "HUIT DE COUPE",
+  "canonical_id": 43,
+  "values": {
+   "full/courts0/mat0": 8,
+   "full/courts0/mat22": 8,
+   "full/courts11-14/mat0": 8,
+   "full/courts11-14/mat22": 8
+  }
+ },
+ {
+  "id": "minor:22",
+  "label": "NEUF DE COUPE",
+  "canonical_id": 44,
+  "values": {
+   "full/courts0/mat0": 9,
+   "full/courts0/mat22": 9,
+   "full/courts11-14/mat0": 9,
+   "full/courts11-14/mat22": 9
+  }
+ },
+ {
+  "id": "minor:23",
+  "label": "DIX DE COUPE",
+  "canonical_id": 45,
+  "values": {
+   "full/courts0/mat0": 10,
+   "full/courts0/mat22": 10,
+   "full/courts11-14/mat0": 10,
+   "full/courts11-14/mat22": 10
+  }
+ },
+ {
+  "id": "minor:24",
+  "label": "VALET·DE COUPE",
+  "canonical_id": 46,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 11,
+   "full/courts11-14/mat22": 11
+  }
+ },
+ {
+  "id": "minor:25",
+  "label": "CAVALIER·DECOUPE",
+  "canonical_id": 47,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 12,
+   "full/courts11-14/mat22": 12
+  }
+ },
+ {
+  "id": "minor:26",
+  "label": "REYNE DE COUPE",
+  "canonical_id": 48,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 13,
+   "full/courts11-14/mat22": 13
+  }
+ },
+ {
+  "id": "minor:27",
+  "label": "ROY DE COUPE",
+  "canonical_id": 49,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 14,
+   "full/courts11-14/mat22": 14
+  }
+ },
+ {
+  "id": "minor:28",
+  "label": "AS D’EPEE",
+  "canonical_id": 50,
+  "values": {
+   "full/courts0/mat0": 1,
+   "full/courts0/mat22": 1,
+   "full/courts11-14/mat0": 1,
+   "full/courts11-14/mat22": 1
+  }
+ },
+ {
+  "id": "minor:29",
+  "label": "DEUX D’EPEE",
+  "canonical_id": 51,
+  "values": {
+   "full/courts0/mat0": 2,
+   "full/courts0/mat22": 2,
+   "full/courts11-14/mat0": 2,
+   "full/courts11-14/mat22": 2
+  }
+ },
+ {
+  "id": "minor:30",
+  "label": "TROIS D’EPEE",
+  "canonical_id": 52,
+  "values": {
+   "full/courts0/mat0": 3,
+   "full/courts0/mat22": 3,
+   "full/courts11-14/mat0": 3,
+   "full/courts11-14/mat22": 3
+  }
+ },
+ {
+  "id": "minor:31",
+  "label": "QUATRE D’EPEE",
+  "canonical_id": 53,
+  "values": {
+   "full/courts0/mat0": 4,
+   "full/courts0/mat22": 4,
+   "full/courts11-14/mat0": 4,
+   "full/courts11-14/mat22": 4
+  }
+ },
+ {
+  "id": "minor:32",
+  "label": "CINQ D’EPEE",
+  "canonical_id": 54,
+  "values": {
+   "full/courts0/mat0": 5,
+   "full/courts0/mat22": 5,
+   "full/courts11-14/mat0": 5,
+   "full/courts11-14/mat22": 5
+  }
+ },
+ {
+  "id": "minor:33",
+  "label": "SIX D’EPEE",
+  "canonical_id": 55,
+  "values": {
+   "full/courts0/mat0": 6,
+   "full/courts0/mat22": 6,
+   "full/courts11-14/mat0": 6,
+   "full/courts11-14/mat22": 6
+  }
+ },
+ {
+  "id": "minor:34",
+  "label": "SEPT D’EPEE",
+  "canonical_id": 56,
+  "values": {
+   "full/courts0/mat0": 7,
+   "full/courts0/mat22": 7,
+   "full/courts11-14/mat0": 7,
+   "full/courts11-14/mat22": 7
+  }
+ },
+ {
+  "id": "minor:35",
+  "label": "HUIT D’EPEE",
+  "canonical_id": 57,
+  "values": {
+   "full/courts0/mat0": 8,
+   "full/courts0/mat22": 8,
+   "full/courts11-14/mat0": 8,
+   "full/courts11-14/mat22": 8
+  }
+ },
+ {
+  "id": "minor:36",
+  "label": "NEUF D’EPEE",
+  "canonical_id": 58,
+  "values": {
+   "full/courts0/mat0": 9,
+   "full/courts0/mat22": 9,
+   "full/courts11-14/mat0": 9,
+   "full/courts11-14/mat22": 9
+  }
+ },
+ {
+  "id": "minor:37",
+  "label": "DIX D’EPEE",
+  "canonical_id": 59,
+  "values": {
+   "full/courts0/mat0": 10,
+   "full/courts0/mat22": 10,
+   "full/courts11-14/mat0": 10,
+   "full/courts11-14/mat22": 10
+  }
+ },
+ {
+  "id": "minor:38",
+  "label": "VALET·D’EPEE",
+  "canonical_id": 60,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 11,
+   "full/courts11-14/mat22": 11
+  }
+ },
+ {
+  "id": "minor:39",
+  "label": "CAVALIER D’EPEE",
+  "canonical_id": 61,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 12,
+   "full/courts11-14/mat22": 12
+  }
+ },
+ {
+  "id": "minor:40",
+  "label": "REYNE·DEPEE",
+  "canonical_id": 62,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 13,
+   "full/courts11-14/mat22": 13
+  }
+ },
+ {
+  "id": "minor:41",
+  "label": "ROY·D EPEE",
+  "canonical_id": 63,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 14,
+   "full/courts11-14/mat22": 14
+  }
+ },
+ {
+  "id": "minor:42",
+  "label": "AS DE DENIERS",
+  "canonical_id": 64,
+  "values": {
+   "full/courts0/mat0": 1,
+   "full/courts0/mat22": 1,
+   "full/courts11-14/mat0": 1,
+   "full/courts11-14/mat22": 1
+  }
+ },
+ {
+  "id": "minor:43",
+  "label": "DEUX DE DENIERS",
+  "canonical_id": 65,
+  "values": {
+   "full/courts0/mat0": 2,
+   "full/courts0/mat22": 2,
+   "full/courts11-14/mat0": 2,
+   "full/courts11-14/mat22": 2
+  }
+ },
+ {
+  "id": "minor:44",
+  "label": "TROIS DE DENIERS",
+  "canonical_id": 66,
+  "values": {
+   "full/courts0/mat0": 3,
+   "full/courts0/mat22": 3,
+   "full/courts11-14/mat0": 3,
+   "full/courts11-14/mat22": 3
+  }
+ },
+ {
+  "id": "minor:45",
+  "label": "QUATRE DE DENIERS",
+  "canonical_id": 67,
+  "values": {
+   "full/courts0/mat0": 4,
+   "full/courts0/mat22": 4,
+   "full/courts11-14/mat0": 4,
+   "full/courts11-14/mat22": 4
+  }
+ },
+ {
+  "id": "minor:46",
+  "label": "CINQ DE DENIERS",
+  "canonical_id": 68,
+  "values": {
+   "full/courts0/mat0": 5,
+   "full/courts0/mat22": 5,
+   "full/courts11-14/mat0": 5,
+   "full/courts11-14/mat22": 5
+  }
+ },
+ {
+  "id": "minor:47",
+  "label": "SIX DE DENIERS",
+  "canonical_id": 69,
+  "values": {
+   "full/courts0/mat0": 6,
+   "full/courts0/mat22": 6,
+   "full/courts11-14/mat0": 6,
+   "full/courts11-14/mat22": 6
+  }
+ },
+ {
+  "id": "minor:48",
+  "label": "SEPT DE DENIERS",
+  "canonical_id": 70,
+  "values": {
+   "full/courts0/mat0": 7,
+   "full/courts0/mat22": 7,
+   "full/courts11-14/mat0": 7,
+   "full/courts11-14/mat22": 7
+  }
+ },
+ {
+  "id": "minor:49",
+  "label": "HUIT DE DENIERS",
+  "canonical_id": 71,
+  "values": {
+   "full/courts0/mat0": 8,
+   "full/courts0/mat22": 8,
+   "full/courts11-14/mat0": 8,
+   "full/courts11-14/mat22": 8
+  }
+ },
+ {
+  "id": "minor:50",
+  "label": "NEUF DE DENIERS",
+  "canonical_id": 72,
+  "values": {
+   "full/courts0/mat0": 9,
+   "full/courts0/mat22": 9,
+   "full/courts11-14/mat0": 9,
+   "full/courts11-14/mat22": 9
+  }
+ },
+ {
+  "id": "minor:51",
+  "label": "DIX DE DENIERS",
+  "canonical_id": 73,
+  "values": {
+   "full/courts0/mat0": 10,
+   "full/courts0/mat22": 10,
+   "full/courts11-14/mat0": 10,
+   "full/courts11-14/mat22": 10
+  }
+ },
+ {
+  "id": "minor:52",
+  "label": "VALET·DE·DENIERS",
+  "canonical_id": 74,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 11,
+   "full/courts11-14/mat22": 11
+  }
+ },
+ {
+  "id": "minor:53",
+  "label": "CAVALIER·DE·DENIERS",
+  "canonical_id": 75,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 12,
+   "full/courts11-14/mat22": 12
+  }
+ },
+ {
+  "id": "minor:54",
+  "label": "REYNE·DEDENIERS",
+  "canonical_id": 76,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 13,
+   "full/courts11-14/mat22": 13
+  }
+ },
+ {
+  "id": "minor:55",
+  "label": "ROY·DE DENIERS",
+  "canonical_id": 77,
+  "values": {
+   "full/courts0/mat0": 0,
+   "full/courts0/mat22": 0,
+   "full/courts11-14/mat0": 14,
+   "full/courts11-14/mat22": 14
+  }
+ }
+]

@@ -1,0 +1,16 @@
+{
+    "name": "Quint Calculator",
+    "short_name": "Quint Calculator",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FBFAF6",
+    "theme_color": "#FBFAF6",
+    "description": "The quint of a Tarot spread, each numbered Major exactly as likely as any other.",
+    "prefer_related_applications": false,
+    "icons": [
+        {"src": "icons/Icon-192.png", "sizes": "192x192", "type": "image/png"},
+        {"src": "icons/Icon-512.png", "sizes": "512x512", "type": "image/png"},
+        {"src": "icons/Icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+        {"src": "icons/Icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    ]
+}
