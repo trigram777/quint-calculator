@@ -214,14 +214,21 @@ void main() {
     expect(await heights(const Size(1536, 760)), [264, 84]);
   });
 
-  testWidgets('About gives the proof\'s address and the licenses', (tester) async {
+  testWidgets('About gives the proof\'s address, the source\'s and the licenses', (tester) async {
     await start(tester);
     await tester.tap(find.byTooltip(text.about));
     await tester.pumpAndSettle();
     final list = find.byType(Scrollable).last;
-    await tester.scrollUntilVisible(find.byType(SelectableText), 300, scrollable: list);
-    final proof = tester.widget<SelectableText>(find.byType(SelectableText));
-    expect(proof.textSpan!.toPlainText(), '${text.proofLead} ${text.proofAddress}');
+    for (final address in [
+      '${text.proofLead} ${text.proofAddress}',
+      '${text.sourceLead} ${text.sourceAddress}',
+    ]) {
+      final shown = find.byWidgetPredicate(
+        (w) => w is SelectableText && w.textSpan!.toPlainText() == address,
+      );
+      await tester.scrollUntilVisible(shown, 300, scrollable: list);
+      expect(shown, findsOneWidget);
+    }
     await tester.scrollUntilVisible(find.text(text.artLicense), 300, scrollable: list);
     expect(find.text(text.artLicense), findsOneWidget);
     await tester.tap(find.text(text.artLicense));

@@ -1,7 +1,7 @@
 name: quint
 description: "Quint Calculator: a Tarot spread's exactly even quint."
 publish_to: 'none'
-version: 1.0.1+2  # lib/text.dart's appVersion, kept equal by a test
+version: 1.0.2+3  # lib/text.dart's appVersion, kept equal by a test
 
 environment:
   sdk: ^3.14.3

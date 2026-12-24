@@ -1,5 +1,5 @@
-/// About: what the quint is, why the calculator's is even, the proof's address, the credits and
-/// the licenses.
+/// About: what the quint is, why the calculator's is even, the proof's address, the credits,
+/// the source's address and the licenses.
 library;
 
 import 'package:flutter/services.dart';
@@ -19,6 +19,22 @@ class AboutScreen extends StatelessWidget {
       padding: const EdgeInsets.only(bottom: 14),
       child: Text(s, style: body),
     );
+    // Selectable: the app opens no links.
+    Widget address(String lead, String address) => Padding(
+      padding: const EdgeInsets.only(bottom: 14),
+      child: SelectableText.rich(
+        TextSpan(
+          style: body,
+          children: [
+            TextSpan(text: '$lead '),
+            TextSpan(
+              text: address,
+              style: const TextStyle(fontWeight: FontWeight.w600),
+            ),
+          ],
+        ),
+      ),
+    );
     Widget link(String label, VoidCallback onTap) => Align(
       alignment: Alignment.centerLeft,
       child: TextButton(
@@ -34,23 +50,10 @@ class AboutScreen extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
           children: [
             for (final p in text.aboutParagraphs) para(p),
-            Padding(
-              padding: const EdgeInsets.only(bottom: 14),
-              child: SelectableText.rich(
-                TextSpan(
-                  style: body,
-                  children: [
-                    const TextSpan(text: '${text.proofLead} '),
-                    const TextSpan(
-                      text: text.proofAddress,
-                      style: TextStyle(fontWeight: FontWeight.w600),
-                    ),
-                  ],
-                ),
-              ),
-            ),
+            address(text.proofLead, text.proofAddress),
             para(text.sobriety),
             para(text.credit),
+            address(text.sourceLead, text.sourceAddress),
             link(
               text.artLicense,
               () => Navigator.of(context).push(

@@ -1,7 +1,7 @@
 /// Every piece of text the app shows.
 library;
 
-const String appVersion = '1.0.1';
+const String appVersion = '1.0.2';
 
 const String appTitle = 'Quint Calculator';
 
@@ -55,6 +55,9 @@ const String sobriety =
 const String credit =
     'The cards: CBD Tarot de Marseille by Dr. Yoav Ben-Dov, www.cbdtarot.com, CC BY-NC-SA 3.0, '
     'upscaled for Tarot-Ching. The Quint Calculator is by Chris Coleman (hepteract.com).';
+const String sourceLead =
+    'The code is free software under the GNU General Public License, version 3 or later:';
+const String sourceAddress = 'github.com/trigram777/quint-calculator';
 const String artLicense = 'The cards’ license';
 const String packageLicenses = 'Licenses';
 String version(String v) => 'Version $v';
